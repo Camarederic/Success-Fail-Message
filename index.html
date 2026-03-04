@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -18,6 +18,39 @@
     />
   </head>
   <body>
+    <div class="container">
+      <div class="content">
+        <div class="success">
+          <button class="btn success-btn" type="button">Submit</button>
+          <div class="success-modal modal">
+            <div class="modal-icon success-icon">
+              <i class="fas fa-check"></i>
+            </div>
+            <div class="modal-top">
+              <h1>Success!</h1>
+            </div>
+            <div class="modal-bottom modal-bottom-success">
+              <button type="button" class="modal-btn">Go Ahead</button>
+            </div>
+          </div>
+        </div>
+        <div class="fail">
+          <button class="btn fail-btn" type="button">Submit</button>
+          <div class="fail-modal modal">
+            <div class="modal-icon fail-icon">
+              <i class="fas fa-x"></i>
+            </div>
+            <div class="modal-top">
+              <h1>Fail!</h1>
+            </div>
+            <div class="modal-bottom modal-bottom-fail">
+              <button type="button" class="modal-btn">Try Again</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <script src="script.js"></script>
   </body>
 </html>
